@@ -1,4 +1,4 @@
-package Collections_Concept;
+package Collections_Concept.ArrayList_Concept;
 
 import java.util.ArrayList;
 import java.util.HashMap;

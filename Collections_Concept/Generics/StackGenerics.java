@@ -1,4 +1,4 @@
-package Generics;
+package Collections_Concept.Generics;
 
 public class StackGenerics<T> {
     
